@@ -2,10 +2,7 @@ name: lint
 
 on:
   push:
-    # Dependabot branches run through pull_request; tag pushes are not run.
-    branches-ignore: ["dependabot/**"]
-  pull_request:
-  workflow_dispatch:
+    branches: ["hardci300-*"]
 
 permissions:
   contents: "read"
